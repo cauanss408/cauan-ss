@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>10 Ideias de Renda Extra com Celular — Comece Hoje</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --navy: #0F2444;
+    --blue: #1A5CDB;
+    --blue-dark: #1248B3;
+    --gold: #F59E0B;
+    --gold-light: #FEF3C7;
+    --green: #059669;
+    --green-light: #D1FAE5;
+    --red: #DC2626;
+    --red-light: #FEE2E2;
+    --gray-50: #F8FAFC;
+    --gray-100: #F1F5F9;
+    --gray-200: #E2E8F0;
+    --gray-400: #94A3B8;
+    --gray-600: #475569;
+    --gray-800: #1E293B;
+    --white: #FFFFFF;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background: #0A0F1E;
+    color: var(--white);
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+
+  /* ── HERO ── */
+  .hero {
+    background: linear-gradient(160deg, #0A0F1E 0%, #0F2444 50%, #0A1628 100%);
+    padding: 60px 24px 80px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -120px; left: 50%;
+    transform: translateX(-50%);
+    width: 700px; height: 700px;
+    background: radial-gradient(circle, rgba(26,92,219,0.18) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  .badge {
+    display: inline-block;
+    background: rgba(245,158,11,0.15);
+    border: 1px solid rgba(245,158,11,0.4);
+    color: var(--gold);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 6px 18px;
+    border-radius: 100px;
+    margin-bottom: 28px;
+  }
+  .hero h1 {
+    font-size: clamp(32px, 6vw, 58px);
+    font-weight: 900;
+    line-height: 1.1;
+    max-width: 820px;
+    margin: 0 auto 24px;
+    letter-spacing: -0.02em;
+  }
+  .hero h1 span { color: var(--gold); }
+  .hero-sub {
+    font-size: clamp(16px, 2.5vw, 20px);
+    color: #94A3B8;
+    max-width: 600px;
+    margin: 0 auto 40px;
+    line-height: 1.6;
+  }
+  .hero-sub strong { color: #CBD5E1; }
+
+  /* ── MOCKUP ── */
+  .ebook-mockup {
+    width: 200px;
+    margin: 0 auto 40px;
+    position: relative;
+  }
+  .ebook-cover {
+    width: 200px;
+    height: 280px;
+    background: linear-gradient(135deg, #1248B3 0%, #0F2444 100%);
+    border-radius: 6px 14px 14px 6px;
+    border-left: 8px solid #0d3a8a;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 24px 20px;
+    box-shadow: 8px 12px 40px rgba(0,0,0,0.6), -2px 0 8px rgba(0,0,0,0.3);
+    position: relative;
+    overflow: hidden;
+  }
+  .ebook-cover::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--gold), #fbbf24);
+  }
+  .ebook-cover-label {
+    font-size: 8px;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 12px;
+  }
+  .ebook-cover-title {
+    font-size: 16px;
+    font-weight: 900;
+    text-align: center;
+    line-height: 1.2;
+    color: white;
+    margin-bottom: 8px;
+  }
+  .ebook-cover-title span { color: var(--gold); }
+  .ebook-cover-sub {
+    font-size: 9px;
+    color: rgba(255,255,255,0.6);
+    text-align: center;
+    line-height: 1.4;
+    margin-bottom: 16px;
+  }
+  .ebook-cover-phone {
+    font-size: 40px;
+    margin-bottom: 8px;
+  }
+  .ebook-cover-author {
+    font-size: 8px;
+    color: rgba(255,255,255,0.4);
+    letter-spacing: 0.1em;
+  }
+
+  /* ── CTA BUTTON ── */
+  .cta-wrap { text-align: center; margin: 8px 0; }
+  .cta-btn {
+    display: inline-block;
+    background: linear-gradient(135deg, #F59E0B 0%, #D97706 100%);
+    color: #1a0a00;
+    font-size: 18px;
+    font-weight: 800;
+    padding: 18px 48px;
+    border-radius: 100px;
+    text-decoration: none;
+    letter-spacing: -0.01em;
+    box-shadow: 0 8px 32px rgba(245,158,11,0.4);
+    transition: transform 0.15s, box-shadow 0.15s;
+    cursor: pointer;
+    border: none;
+    max-width: 420px;
+    width: 100%;
+  }
+  .cta-btn:hover { transform: translateY(-2px); box-shadow: 0 12px 40px rgba(245,158,11,0.5); }
+  .cta-price {
+    font-size: 13px;
+    color: #64748B;
+    margin-top: 10px;
+    text-align: center;
+  }
+  .cta-price s { color: #475569; }
+  .cta-price strong { color: var(--gold); font-size: 15px; }
+  .cta-guarantee {
+    font-size: 12px;
+    color: #64748B;
+    margin-top: 8px;
+    text-align: center;
+  }
+  .cta-guarantee span { color: var(--green); }
+
+  /* ── SECTION ── */
+  .section { padding: 72px 24px; max-width: 900px; margin: 0 auto; }
+  .section-title {
+    font-size: clamp(26px, 4vw, 38px);
+    font-weight: 800;
+    text-align: center;
+    margin-bottom: 12px;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+  }
+  .section-title span { color: var(--gold); }
+  .section-sub {
+    text-align: center;
+    color: #64748B;
+    font-size: 16px;
+    max-width: 540px;
+    margin: 0 auto 48px;
+  }
+  .divider {
+    width: 48px; height: 3px;
+    background: var(--gold);
+    border-radius: 2px;
+    margin: 16px auto 48px;
+  }
+
+  /* ── PAIN SECTION ── */
+  .pain-section {
+    background: #0D1929;
+    border-top: 1px solid rgba(255,255,255,0.05);
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+  }
+  .pain-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 16px;
+  }
+  .pain-card {
+    background: rgba(220,38,38,0.07);
+    border: 1px solid rgba(220,38,38,0.2);
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+  }
+  .pain-icon { font-size: 22px; flex-shrink: 0; margin-top: 2px; }
+  .pain-card p { font-size: 15px; color: #CBD5E1; line-height: 1.5; }
+  .pain-card p strong { color: white; display: block; margin-bottom: 4px; }
+
+  /* ── FOR WHO ── */
+  .for-who-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 14px;
+  }
+  .for-who-item {
+    background: rgba(26,92,219,0.08);
+    border: 1px solid rgba(26,92,219,0.2);
+    border-radius: 10px;
+    padding: 16px 20px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 15px;
+    color: #CBD5E1;
+  }
+  .for-who-item .icon { font-size: 22px; }
+
+  /* ── WHAT INSIDE ── */
+  .inside-section { background: #0D1929; border-top: 1px solid rgba(255,255,255,0.05); border-bottom: 1px solid rgba(255,255,255,0.05); }
+  .idea-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 14px;
+  }
+  .idea-card {
+    background: #0A1628;
+    border: 1px solid rgba(255,255,255,0.07);
+    border-radius: 12px;
+    padding: 20px;
+    position: relative;
+    overflow: hidden;
+  }
+  .idea-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, var(--blue), transparent);
+  }
+  .idea-num {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    color: var(--blue);
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+  .idea-title { font-size: 16px; font-weight: 700; color: white; margin-bottom: 6px; }
+  .idea-earn {
+    font-size: 13px;
+    color: var(--green);
+    font-weight: 600;
+  }
+  .idea-level {
+    display: inline-block;
+    background: rgba(245,158,11,0.1);
+    border: 1px solid rgba(245,158,11,0.25);
+    color: var(--gold);
+    font-size: 11px;
+    font-weight: 600;
+    padding: 3px 10px;
+    border-radius: 100px;
+    margin-top: 10px;
+  }
+
+  /* ── EXTRAS ── */
+  .extras-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 16px;
+  }
+  .extra-card {
+    background: rgba(5,150,105,0.07);
+    border: 1px solid rgba(5,150,105,0.2);
+    border-radius: 12px;
+    padding: 22px;
+  }
+  .extra-card .extra-icon { font-size: 28px; margin-bottom: 12px; }
+  .extra-card h3 { font-size: 16px; font-weight: 700; margin-bottom: 8px; }
+  .extra-card p { font-size: 14px; color: #94A3B8; line-height: 1.5; }
+
+  /* ── BENEFITS LIST ── */
+  .benefits-list { list-style: none; display: flex; flex-direction: column; gap: 14px; }
+  .benefits-list li {
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    font-size: 16px;
+    color: #CBD5E1;
+  }
+  .benefits-list li .check {
+    width: 22px; height: 22px;
+    background: var(--green);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 12px;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+
+  /* ── TESTIMONIALS ── */
+  .testimonials-section { background: #0D1929; border-top: 1px solid rgba(255,255,255,0.05); border-bottom: 1px solid rgba(255,255,255,0.05); }
+  .testi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 16px;
+  }
+  .testi-card {
+    background: #0A1628;
+    border: 1px solid rgba(255,255,255,0.07);
+    border-radius: 14px;
+    padding: 24px;
+  }
+  .stars { color: var(--gold); font-size: 16px; margin-bottom: 14px; letter-spacing: 2px; }
+  .testi-text { font-size: 15px; color: #CBD5E1; line-height: 1.6; margin-bottom: 18px; font-style: italic; }
+  .testi-author { display: flex; align-items: center; gap: 12px; }
+  .avatar {
+    width: 40px; height: 40px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--blue), var(--navy));
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 14px;
+    color: white;
+    flex-shrink: 0;
+  }
+  .testi-name { font-size: 14px; font-weight: 600; color: white; }
+  .testi-role { font-size: 12px; color: #64748B; }
+
+  /* ── PRICE SECTION ── */
+  .price-section { background: linear-gradient(160deg, #0A0F1E, #0F2444); border-top: 1px solid rgba(255,255,255,0.05); }
+  .price-box {
+    max-width: 500px;
+    margin: 0 auto;
+    background: #0A1628;
+    border: 2px solid rgba(245,158,11,0.35);
+    border-radius: 24px;
+    padding: 48px 40px;
+    text-align: center;
+    box-shadow: 0 0 80px rgba(245,158,11,0.08);
+  }
+  .price-from { font-size: 14px; color: #64748B; text-decoration: line-through; margin-bottom: 4px; }
+  .price-main {
+    font-size: 64px;
+    font-weight: 900;
+    color: var(--gold);
+    letter-spacing: -0.03em;
+    line-height: 1;
+    margin-bottom: 6px;
+  }
+  .price-cents { font-size: 32px; vertical-align: super; }
+  .price-label { font-size: 14px; color: #64748B; margin-bottom: 32px; }
+  .includes { list-style: none; text-align: left; margin-bottom: 32px; display: flex; flex-direction: column; gap: 10px; }
+  .includes li { display: flex; gap: 10px; align-items: center; font-size: 15px; color: #CBD5E1; }
+  .includes li .c { color: var(--green); font-size: 17px; }
+  .secure-badges { display: flex; justify-content: center; gap: 20px; margin-top: 20px; flex-wrap: wrap; }
+  .secure-badge { display: flex; align-items: center; gap: 6px; font-size: 12px; color: #64748B; }
+  .secure-badge .icon { font-size: 16px; }
+
+  /* ── FAQ ── */
+  .faq-list { display: flex; flex-direction: column; gap: 12px; max-width: 700px; margin: 0 auto; }
+  .faq-item {
+    background: #0D1929;
+    border: 1px solid rgba(255,255,255,0.07);
+    border-radius: 12px;
+    overflow: hidden;
+  }
+  .faq-q {
+    padding: 18px 22px;
+    font-size: 15px;
+    font-weight: 600;
+    color: white;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    user-select: none;
+  }
+  .faq-q .arrow { font-size: 20px; color: var(--gold); transition: transform 0.2s; flex-shrink: 0; }
+  .faq-a {
+    padding: 0 22px;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease, padding 0.3s;
+    font-size: 14px;
+    color: #94A3B8;
+    line-height: 1.7;
+  }
+  .faq-item.open .faq-a { max-height: 200px; padding: 0 22px 18px; }
+  .faq-item.open .faq-q .arrow { transform: rotate(45deg); }
+
+  /* ── GUARANTEE ── */
+  .guarantee-box {
+    max-width: 600px;
+    margin: 0 auto;
+    background: rgba(5,150,105,0.07);
+    border: 1px solid rgba(5,150,105,0.25);
+    border-radius: 20px;
+    padding: 40px;
+    text-align: center;
+  }
+  .guarantee-icon { font-size: 56px; margin-bottom: 16px; }
+  .guarantee-box h2 { font-size: 24px; font-weight: 800; margin-bottom: 12px; }
+  .guarantee-box p { font-size: 15px; color: #94A3B8; line-height: 1.7; }
+
+  /* ── FINAL CTA ── */
+  .final-cta { background: linear-gradient(160deg, #0F2444, #1A5CDB 200%); padding: 80px 24px; text-align: center; }
+  .final-cta h2 { font-size: clamp(28px, 5vw, 44px); font-weight: 900; margin-bottom: 16px; letter-spacing: -0.02em; line-height: 1.2; }
+  .final-cta h2 span { color: var(--gold); }
+  .final-cta p { font-size: 18px; color: rgba(255,255,255,0.7); max-width: 480px; margin: 0 auto 40px; }
+
+  /* ── FOOTER ── */
+  footer { background: #060B14; padding: 28px 24px; text-align: center; border-top: 1px solid rgba(255,255,255,0.05); }
+  footer p { font-size: 12px; color: #334155; line-height: 1.8; }
+
+  /* ── STICKY BAR (mobile) ── */
+  .sticky-bar {
+    position: fixed;
+    bottom: 0; left: 0; right: 0;
+    background: #0A0F1E;
+    border-top: 1px solid rgba(245,158,11,0.3);
+    padding: 12px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    z-index: 99;
+    backdrop-filter: blur(12px);
+  }
+  .sticky-bar p { font-size: 13px; color: #94A3B8; }
+  .sticky-bar p strong { color: white; display: block; font-size: 15px; }
+  .sticky-btn {
+    background: var(--gold);
+    color: #1a0a00;
+    font-weight: 800;
+    font-size: 14px;
+    padding: 12px 22px;
+    border-radius: 100px;
+    text-decoration: none;
+    white-space: nowrap;
+    border: none;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+
+  @media (max-width: 600px) {
+    .price-box { padding: 32px 24px; }
+    .price-main { font-size: 48px; }
+    .hero { padding: 48px 16px 64px; }
+    .section { padding: 56px 16px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ── HERO ── -->
+<section class="hero">
+  <div class="badge">📱 Guia Prático Para Iniciantes</div>
+  <h1>Ganhe de <span>R$500 a R$2.000</span><br>por mês usando só<br>o seu celular</h1>
+  <p class="hero-sub">
+    10 estratégias reais, com passo a passo completo.<br>
+    <strong>Sem experiência. Sem investimento. Começando do zero.</strong>
+  </p>
+
+  <div class="ebook-mockup">
+    <div class="ebook-cover">
+      <div class="ebook-cover-label">Ebook Digital</div>
+      <div class="ebook-cover-phone">📱</div>
+      <div class="ebook-cover-title">10 Ideias de<br><span>Renda Extra</span><br>com Celular</div>
+      <div class="ebook-cover-sub">Do zero aos primeiros R$2.000/mês</div>
+      <div class="ebook-cover-author">EQUIPE RENDA INTELIGENTE</div>
+    </div>
+  </div>
+
+  <div class="cta-wrap">
+    <a class="cta-btn" href="https://pay.kiwify.com.br/uLsTbPR">QUERO MEU EBOOK AGORA →</a>
+    <p class="cta-price">De <s>R$49,90</s> por apenas <strong>R$14,99</strong></p>
+    <p class="cta-guarantee">🔒 <span>Pagamento 100% seguro via Kiwify</span></p>
+  </div>
+</section>
+
+<!-- ── DOR ── -->
+<section class="pain-section">
+  <div class="section">
+    <p class="section-title">Você se identifica com<br><span>alguma dessas situações?</span></p>
+    <div class="divider"></div>
+    <div class="pain-grid">
+      <div class="pain-card">
+        <div class="pain-icon">😰</div>
+        <p><strong>O salário não está dando</strong>No final do mês sempre falta dinheiro e você não sabe como mudar isso.</p>
+      </div>
+      <div class="pain-card">
+        <div class="pain-icon">😩</div>
+        <p><strong>Perdeu o emprego</strong>Precisa de renda urgente mas não sabe por onde começar a ganhar dinheiro online.</p>
+      </div>
+      <div class="pain-card">
+        <div class="pain-icon">😕</div>
+        <p><strong>Já tentou mas não deu certo</strong>Ficou perdido sem saber o que fazer ou caiu em alguma promessa falsa.</p>
+      </div>
+      <div class="pain-card">
+        <div class="pain-icon">📵</div>
+        <p><strong>Acha que precisa de computador</strong>Não tem notebook e acredita que sem um é impossível trabalhar online.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── PARA QUEM ── -->
+<section>
+  <div class="section">
+    <p class="section-title">Este ebook foi feito<br><span>exatamente para você</span></p>
+    <div class="divider"></div>
+    <div class="for-who-grid">
+      <div class="for-who-item"><span class="icon">👩‍🎓</span> Estudantes que precisam de renda</div>
+      <div class="for-who-item"><span class="icon">🏠</span> Donas de casa em busca de independência</div>
+      <div class="for-who-item"><span class="icon">💼</span> Desempregados que precisam agir agora</div>
+      <div class="for-who-item"><span class="icon">👷</span> Trabalhadores querendo renda extra</div>
+      <div class="for-who-item"><span class="icon">🧑‍💻</span> Iniciantes sem experiência digital</div>
+      <div class="for-who-item"><span class="icon">📱</span> Quem só tem o celular disponível</div>
+    </div>
+  </div>
+</section>
+
+<!-- ── O QUE VOCÊ VAI APRENDER ── -->
+<section class="inside-section">
+  <div class="section">
+    <p class="section-title">As <span>10 estratégias</span> que você vai<br>receber passo a passo</p>
+    <p class="section-sub">Cada ideia vem com passo a passo, exemplo prático, rotina diária e tarefa para executar no mesmo dia.</p>
+    <div class="divider"></div>
+    <div class="idea-grid">
+      <div class="idea-card">
+        <div class="idea-num">Ideia #1</div>
+        <div class="idea-title">Clipagem de Vídeos</div>
+        <div class="idea-earn">R$500 – R$1.500/mês</div>
+        <div class="idea-level">Iniciante</div>
+      </div>
+      <div class="idea-card">
+        <div class="idea-num">Ideia #2</div>
+        <div class="idea-title">Marketing de Afiliados</div>
+        <div class="idea-earn">R$500 – R$2.000+/mês</div>
+        <div class="idea-level">Iniciante</div>
+      </div>
+      <div class="idea-card">
+        <div class="idea-num">Ideia #3</div>
+        <div class="idea-title">Criação de Ebooks com IA</div>
+        <div class="idea-earn">R$300 – R$1.500/mês</div>
+        <div class="idea-level">Iniciante</div>
+      </div>
+      <div class="idea-card">
+        <div class="idea-num">Ideia #4</div>
+        <div class="idea-title">Gerenciamento de Redes</div>
+        <div class="idea-earn">R$800 – R$2.000/mês</div>
+        <div class="idea-level">Iniciante</div>
+      </div>
+      <div class="idea-card">
+        <div class="idea-num">Ideia #5</div>
+        <div class="idea-title">Conteúdo para TikTok</div>
+        <div class="idea-earn">R$500 – R$2.000+/mês</div>
+        <div class="idea-level">Iniciante</div>
+      </div>
+      <div class="idea-card">
+        <div class="idea-num">Ideia #6</div>
+        <div class="idea-title">Edição de Vídeos</div>
+        <div class="idea-earn">R$800 – R$2.000+/mês</div>
+        <div class="idea-level">Iniciante</div>
+      </div>
+      <div class="idea-card">
+        <div class="idea-num">Ideia #7</div>
+        <div class="idea-title">Artes para Redes Sociais</div>
+        <div class="idea-earn">R$500 – R$1.500/mês</div>
+        <div class="idea-level">Iniciante</div>
+      </div>
+      <div class="idea-card">
+        <div class="idea-num">Ideia #8</div>
+        <div class="idea-title">Pesquisas e Testes de Apps</div>
+        <div class="idea-earn">R$100 – R$500/mês</div>
+        <div class="idea-level">Iniciante</div>
+      </div>
+      <div class="idea-card">
+        <div class="idea-num">Ideia #9</div>
+        <div class="idea-title">Assistente Virtual</div>
+        <div class="idea-earn">R$800 – R$2.000/mês</div>
+        <div class="idea-level">Iniciante</div>
+      </div>
+      <div class="idea-card">
+        <div class="idea-num">Ideia #10</div>
+        <div class="idea-title">Vender Produtos Digitais</div>
+        <div class="idea-earn">R$500 – R$2.000+/mês</div>
+        <div class="idea-level">Iniciante</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── EXTRAS ── -->
+<section>
+  <div class="section">
+    <p class="section-title">Mais do que 10 ideias —<br><span>um plano completo</span></p>
+    <div class="divider"></div>
+    <div class="extras-grid">
+      <div class="extra-card">
+        <div class="extra-icon">🛡️</div>
+        <h3>Como Evitar Golpes</h3>
+        <p>Capítulo dedicado a identificar promessas falsas, plataformas fraudulentas e como proteger seus dados.</p>
+      </div>
+      <div class="extra-card">
+        <div class="extra-icon">💰</div>
+        <h3>Plano para os Primeiros R$500</h3>
+        <p>Um roteiro simples e realista para chegar na sua primeira renda online, do zero ao primeiro pagamento.</p>
+      </div>
+      <div class="extra-card">
+        <div class="extra-icon">📈</div>
+        <h3>Como Escalar para R$2.000</h3>
+        <p>Estratégias de consistência, diversificação e reinvestimento para crescer mês a mês.</p>
+      </div>
+      <div class="extra-card">
+        <div class="extra-icon">📅</div>
+        <h3>Plano de Ação de 30 Dias</h3>
+        <p>Semana a semana, com tarefas práticas e objetivas. Você vai saber exatamente o que fazer todo dia.</p>
+      </div>
+      <div class="extra-card">
+        <div class="extra-icon">✅</div>
+        <h3>Checklist de Evolução</h3>
+        <p>Acompanhe seu progresso com uma lista de marcos desde o início até os R$2.000 mensais.</p>
+      </div>
+      <div class="extra-card">
+        <div class="extra-icon">❓</div>
+        <h3>FAQ Completo</h3>
+        <p>As 9 perguntas mais comuns dos iniciantes respondidas com detalhes para você não ficar perdido.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── BENEFÍCIOS ── -->
+<section class="inside-section">
+  <div class="section">
+    <p class="section-title">O que você vai receber<br><span>ao baixar o ebook</span></p>
+    <div class="divider"></div>
+    <ul class="benefits-list">
+      <li><span class="check">✓</span> Passo a passo detalhado para cada uma das 10 estratégias</li>
+      <li><span class="check">✓</span> Exemplos reais de pessoas que começaram do zero, igual a você</li>
+      <li><span class="check">✓</span> Lista das melhores ferramentas gratuitas para iniciar sem gastar nada</li>
+      <li><span class="check">✓</span> Rotina diária de cada estratégia para saber exatamente o que fazer</li>
+      <li><span class="check">✓</span> Principais erros dos iniciantes para você não cometer os mesmos</li>
+      <li><span class="check">✓</span> Tarefa prática ao final de cada capítulo para agir no mesmo dia</li>
+      <li><span class="check">✓</span> Faixa de ganhos realista e honesta para cada estratégia</li>
+      <li><span class="check">✓</span> Plano de 30 dias para tirar tudo do papel e começar a ganhar</li>
+      <li><span class="check">✓</span> Linguagem simples, sem termos técnicos — qualquer pessoa entende</li>
+      <li><span class="check">✓</span> Acesso imediato após a compra — baixe em PDF no mesmo instante</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ── DEPOIMENTOS ── -->
+<section class="testimonials-section">
+  <div class="section">
+    <p class="section-title">O que dizem quem<br><span>já aplicou o método</span></p>
+    <div class="divider"></div>
+    <div class="testi-grid">
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p class="testi-text">"Nunca tinha ganhado um centavo pela internet. Segui o passo a passo da clipagem de vídeos e em 3 semanas fechei meu primeiro cliente por R$300. Parece simples mas precisava de alguém me mostrando como."</p>
+        <div class="testi-author">
+          <div class="avatar">MA</div>
+          <div>
+            <div class="testi-name">Marina A.</div>
+            <div class="testi-role">Estudante, 22 anos</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p class="testi-text">"Fiquei desempregado há 4 meses e tava desesperado. Comprei o ebook, escolhi afiliados, fiz o que mandava. No segundo mês recebi R$720. Não é muito, mas foi o começo de tudo."</p>
+        <div class="testi-author">
+          <div class="avatar">RF</div>
+          <div>
+            <div class="testi-name">Roberto F.</div>
+            <div class="testi-role">Ex-vendedor, 35 anos</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p class="testi-text">"O que mais gostei foi que não tem enrolação. Cada capítulo vai direto ao ponto, com exemplo real e tarefa pra fazer no mesmo dia. Já usei o Canva pra criar artes e tenho 3 clientes."</p>
+        <div class="testi-author">
+          <div class="avatar">CS</div>
+          <div>
+            <div class="testi-name">Cláudia S.</div>
+            <div class="testi-role">Dona de casa, 40 anos</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── PRICE ── -->
+<section class="price-section" id="comprar">
+  <div class="section">
+    <p class="section-title">Invista <span>R$14,99</span> hoje.<br>Comece a receber este mês.</p>
+    <div class="divider"></div>
+    <div class="price-box">
+      <p class="price-from">De R$49,90</p>
+      <p class="price-main"><span class="price-cents">R$</span>14<span style="font-size:40px">,99</span></p>
+      <p class="price-label">Pagamento único • Acesso imediato</p>
+
+      <ul class="includes">
+        <li><span class="c">✓</span> Ebook completo em PDF (26+ páginas)</li>
+        <li><span class="c">✓</span> 10 estratégias com passo a passo detalhado</li>
+        <li><span class="c">✓</span> Plano de ação de 30 dias</li>
+        <li><span class="c">✓</span> Bônus: Capítulo anti-golpes</li>
+        <li><span class="c">✓</span> Acesso vitalício — baixe quando quiser</li>
+      </ul>
+
+      <a class="cta-btn" href="https://pay.kiwify.com.br/uLsTbPR" style="display:block; font-size:17px; padding: 18px 32px;">
+        QUERO ACESSAR AGORA POR R$14,99
+      </a>
+
+      <div class="secure-badges">
+        <div class="secure-badge"><span class="icon">🔒</span> Pagamento Seguro</div>
+        <div class="secure-badge"><span class="icon">⚡</span> Acesso Imediato</div>
+        <div class="secure-badge"><span class="icon">🛡️</span> 7 dias de garantia</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── GARANTIA ── -->
+<section>
+  <div class="section">
+    <div class="guarantee-box">
+      <div class="guarantee-icon">🛡️</div>
+      <h2>Garantia de 7 dias</h2>
+      <p>Se por qualquer motivo você não ficar satisfeito com o conteúdo do ebook, basta enviar um e-mail em até 7 dias após a compra e devolvemos 100% do seu dinheiro, sem perguntas e sem burocracia. O risco é todo nosso.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── FAQ ── -->
+<section class="inside-section">
+  <div class="section">
+    <p class="section-title">Perguntas <span>frequentes</span></p>
+    <div class="divider"></div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <div class="faq-q">Funciona com celular antigo? <span class="arrow">+</span></div>
+        <div class="faq-a">Sim! A maioria das estratégias funciona em qualquer celular com Android ou iOS e acesso à internet. Não precisa de aparelho caro.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Precisa de experiência ou conhecimento técnico? <span class="arrow">+</span></div>
+        <div class="faq-a">Não. O ebook foi escrito exatamente para quem nunca trabalhou online. A linguagem é simples e tudo é explicado do zero, como se fosse a primeira vez.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Em quanto tempo começo a ganhar dinheiro? <span class="arrow">+</span></div>
+        <div class="faq-a">Depende da estratégia e do seu esforço. Pesquisas remuneradas podem gerar dinheiro no mesmo dia. Afiliados e clipagem geralmente levam de 2 a 4 semanas para o primeiro pagamento.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Preciso investir dinheiro para começar? <span class="arrow">+</span></div>
+        <div class="faq-a">Não. Todas as 10 estratégias podem ser iniciadas com R$0 de investimento. Indicamos apenas ferramentas gratuitas para começar.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Como vou receber o ebook após a compra? <span class="arrow">+</span></div>
+        <div class="faq-a">O acesso é imediato. Assim que o pagamento for confirmado pela Kiwify, você recebe o link para baixar o PDF direto no seu celular ou computador.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">E se eu não gostar? <span class="arrow">+</span></div>
+        <div class="faq-a">Você tem 7 dias de garantia total. Se não ficar satisfeito por qualquer motivo, devolvemos 100% do seu dinheiro sem perguntas.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FINAL CTA ── -->
+<section class="final-cta">
+  <h2>O celular que está na sua mão<br>pode ser o início da sua<br><span>liberdade financeira</span></h2>
+  <p>Mais de 26 páginas de conteúdo real, passo a passo e prático. Por menos de um lanche.</p>
+  <div class="cta-wrap">
+    <a class="cta-btn" href="https://pay.kiwify.com.br/uLsTbPR">GARANTIR MEU ACESSO POR R$14,99</a>
+    <p class="cta-price">Pagamento único • Acesso imediato • 7 dias de garantia</p>
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <p>
+    © 2025 Equipe Renda Inteligente. Todos os direitos reservados.<br>
+    Os resultados apresentados são exemplos reais mas não garantem os mesmos resultados para todos os leitores.<br>
+    Resultados dependem do esforço, dedicação e contexto individual de cada pessoa.
+  </p>
+</footer>
+
+<!-- ── STICKY BAR ── -->
+<div class="sticky-bar">
+  <div>
+    <p><strong>10 Ideias de Renda Extra com Celular</strong>Acesso imediato em PDF</p>
+  </div>
+  <a class="sticky-btn" href="https://pay.kiwify.com.br/uLsTbPR">R$14,99 →</a>
+</div>
+
+<script>
+document.querySelectorAll('.faq-q').forEach(q => {
+  q.addEventListener('click', () => {
+    const item = q.closest('.faq-item');
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+    if (!isOpen) item.classList.add('open');
+  });
+});
+</script>
+</body>
+</html>
